@@ -1,0 +1,6 @@
+{
+  "name": "Patawi Coffee",
+  "description": "Integrated digital coffee shop platform for Patawi Coffee Purwokerto — specialty coffee catalog, beans, online ordering, QR menu, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
